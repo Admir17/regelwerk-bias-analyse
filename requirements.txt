@@ -1,0 +1,9 @@
+folktables
+pandas
+numpy
+pyarrow
+scikit-learn
+statsmodels
+matplotlib
+jupyter
+pytest
